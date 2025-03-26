@@ -1,0 +1,16 @@
+{
+  "name": "@your-username/test-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for test-mcp-server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["mcp", "smithery"],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.7.0"
+  }
+}

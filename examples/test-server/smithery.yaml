@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      exampleConfig:
+        type: string
+        description: Example configuration parameter
+    required: []
+  commandFunction: |
+    function generateCommand(config) {
+      return {
+        command: "node",
+        args: ["index.js"],
+        env: {}
+      };
+    }

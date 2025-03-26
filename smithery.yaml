@@ -1,0 +1,19 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      smitheryApiToken:
+        type: string
+        description: Smithery API token for deployment operations
+    required: []
+  commandFunction: |
+    function generateCommand(config) {
+      return {
+        command: "node",
+        args: ["src/index.js"],
+        env: {
+          SMITHERY_API_TOKEN: config.smitheryApiToken || ""
+        }
+      };
+    } 
