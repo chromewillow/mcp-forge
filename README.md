@@ -2,6 +2,10 @@
 
 A powerful MCP server generator for Smithery with Cursor IDE integration.
 
+<a href="https://glama.ai/mcp/servers/@chromewillow/mcp-forge">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@chromewillow/mcp-forge/badge" alt="Forge MCP server" />
+</a>
+
 ## Features
 
 - Generate new MCP servers from templates
@@ -64,4 +68,4 @@ Gives instructions for deploying to Smithery.
 
 ## License
 
-MIT 
+MIT
